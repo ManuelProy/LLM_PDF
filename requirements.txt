@@ -1,7 +1,7 @@
 langchain>=0.2
 langchain-community>=0.2
 transformers>=4.40
-sentence-transformers>=3.0
+sentence-transformers>=6.3.0
 textract>=1.6
 ipywidgets>=8.1
 pandas>=2.0
